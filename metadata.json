@@ -1,0 +1,6 @@
+{
+  "name": "LPG Business Manager BD",
+  "description": "বাংলাদেশের LPG ব্যবসায়ীদের জন্য একটি সম্পূর্ণ অফলাইন স্টক, বিক্রি, ক্রয়, কাস্টমার বাকি, খরচ ও লাভ-লোকসানের হিসাব রাখার অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
